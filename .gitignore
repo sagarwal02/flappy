@@ -1,0 +1,5 @@
+test.sbatch
+outputs/
+logs/
+data/
+**/__pycache__/
